@@ -7,7 +7,7 @@ Statische Website (HTML, CSS, JavaScript ohne Bibliotheken). Läuft auf jedem We
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Start: Hero mit Teamfoto, drei hervorgehobene Angebote, zwei Geschäftsbereiche, „1989“ mit Zitat Alfred Kunz, Region, Kontakt |
+| `index.html` | Start: Vollbild-Foto, drei hervorgehobene Angebote, Zitat Alfred Kunz, zwei Geschäftsbereiche, Team, Region, Kontakt |
 | `immobilienangebote.html` | Alle 17 aktuellen Angebote als Objektregister mit Filter (Grundstücke, Häuser, Wohnungen) |
 | `neubauimmobilien.html` | Neubau über Bauträger, ehrlicher Hinweis „derzeit kein Neubau inseriert“, Referenzen |
 | `gebrauchtimmobilien.html` | 10 Bestandsobjekte, Ankaufsuche für Eigentümer |
@@ -22,18 +22,20 @@ Statische Website (HTML, CSS, JavaScript ohne Bibliotheken). Läuft auf jedem We
 
 Erzeugt mit `python3 -I _werkzeuge/build.py` (nicht im ZIP; liegt im Projektordner). Gestaltung: `assets/css/site.css`, Verhalten: `assets/js/site.js`.
 
-## Gestaltung
+## Gestaltung (Fassung 2, fotografiegeführt)
 
-- **Farben aus dem Firmenzeichen:** Signalrot der Streifen (#e0392a, als Schrift #b92f1f) und Schiefergrau des Bogens, auf warmem Kalksteinton. Die Streifen des Logos sind als kleine Marke vor jeder Abschnittsüberschrift wiederverwendet.
-- **Schrift:** Schibsted Grotesk (Überschriften, Daten) und Newsreader (Einleitungen, Jahreszahl, Zitat). Beide SIL OFL, selbst gehostet.
-- **Objektregister statt Kachelraster:** Bild, Titel, Ort, Objektnummer, Kurzbeschreibung und Eckdaten in einer Zeile wie in einem Maklerverzeichnis.
+- **Fotografie im Mittelpunkt:** Startseite und alle Unterseiten beginnen mit einem Vollbild-Foto echter Objekte aus den Referenzen bzw. Angeboten von Finanz & Bau Concept; Titel, Brotkrumen und Einleitungszeile stehen im Bild. Navigation darüber transparent und weiß, beim Scrollen hell.
+- **Startseite als Abfolge unterschiedlicher Kompositionen:** Vollbild mit Schnellzugriff-Leiste (01–04) → ein Angebot sehr groß mit überlappendem Infofeld, zwei weitere versetzt → Foto/Farbfeld-Paar mit dem Zitat von Alfred Kunz → zwei Geschäftsbereiche als randlose Bildflächen → Teamfoto mit Namen → Region → Kontaktband über Vollbild-Foto.
+- **Typografie:** Newsreader aufrecht in normaler Strichstärke für Überschriften (keine Kursiv-Akzente), Schibsted Grotesk für Text und gesperrte Versal-Labels. Knöpfe eckig und versal.
+- **Farben aus dem Firmenzeichen:** Signalrot (#e0392a, als Schrift #b92f1f), Schiefergrau (Farbfeld #42535b), warmer Kalksteinton.
+- **Großformate:** Für die Vollbildflächen wurden fünf Referenzfotos aus den Originaldateien der alten Website in 1920 px neu exportiert (`ref-*-1920.jpg`).
 - **Kein Tracking, keine Cookies, keine externen Schriften oder Skripte.**
+- Orientierung an sarainnyc.com, bosleyrealestate.com, greenwoodking.com, mrealestate.com (Bildführung, überlappende Infofelder, Foto/Farbfeld-Paare, reduzierte Versal-Navigation); luxurypresence.com angesehen. Keine Inhalte oder Grafiken übernommen.
 
 ## Quellen (abgerufen 28.11.2026)
 
 - **fbcimmobilien.de** (Start, Über uns, Angebot, Maklertätigkeit, Kontakt, Impressum; gesichert in `_alt/`): alle Texte, Teamnamen, Rollen und E-Mail-Adressen, Sprechzeiten, Bauträgerpartner, alle Fotos und Logos.
 - **ImmoScout24-Anbieterliste** `portal.immobilienscout24.de/ergebnisliste/95358265` und die 17 Exposés: Titel, Ort, Preis, Fläche, Zimmer, Baujahr, erster Absatz der Objektbeschreibung, Titelbild. Links führen auf genau diese Exposés.
-- Referenzseiten nur zur Orientierung angesehen: bosleyrealestate.com (Jahres-Lockup „EST.“), greenwoodking.com (angebotsgeführte Startseite), mrealestate.com (ruhige Innenraumfotografie). Nichts übernommen.
 
 ## Offene Punkte (vor Livegang mit Herrn Kunz klären)
 
